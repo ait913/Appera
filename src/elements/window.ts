@@ -2,19 +2,20 @@ import { aElement, aDivElement, aButtonElement, Arribles } from "./elements";
 import { Modal } from "./modal";
 import { WindowArriblesTypeError } from "../core/error";
 import { random_string } from "../core/tools";
+import type { SubmitHandler } from "../core/types";
 
 /**
  * ボタン押下時に実行されるハンドラ
  * - null の場合、そのボタンは描画されない
  */
-export type SubmitHandler = (() => void) | null;
+export type { SubmitHandler };
 
 /**
  * submit 領域に配置されるボタン定義
  * key   : ボタンに表示されるテキスト
  * value : クリック時に実行される関数 or null
  */
-export type Submit = Record<string, SubmitHandler>;
+export type Submit = Record<string, SubmitHandler | null>;
 
 /**
  * aWindowElement に渡す属性

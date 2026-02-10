@@ -1,7 +1,8 @@
 // connection.ts (generics-enabled)
 
 import { TimeoutError, NetworkError, HTTPError } from "../core/error";
-import { Request, type HeadersMap } from "./request";
+import { Request } from "./request";
+import type { HeadersMap } from "../core/types";
 import { ResponsePack } from "./response";
 
 export type RetryOptions = {

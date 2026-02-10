@@ -1,4 +1,5 @@
-export type HeadersMap = Record<string, string>;
+import type { HeadersMap } from "../core/types";
+export type { HeadersMap };
 
 export type HTTPMethod = "GET" | "POST";
 

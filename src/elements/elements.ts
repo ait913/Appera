@@ -5,6 +5,7 @@ import {
     WrapperMountError,
 } from "../core/error";
 import { random_string } from "../core/tools";
+import type { FormSubmitContext, SubmitHandler } from "../core/types";
 
 // Variables
 export const ModalStatusClassName = "active";
@@ -26,6 +27,8 @@ export type Arribles = Partial<{
     click_event: (apv: string) => void;
     htmlArribles: HtmlArribles;
 }>;
+
+export type { FormSubmitContext, SubmitHandler };
 
 // --------------------
 // small guards / utils
@@ -240,15 +243,6 @@ export class aPElement extends aElement {
         super("p", arribles);
     }
 }
-
-export type FormSubmitContext = {
-    event: SubmitEvent;
-    form: HTMLFormElement;
-    data: FormData;
-};
-
-export type SubmitHandler = (ctx: FormSubmitContext) => void | Promise<void>;
-
 export class aFormElement extends aElement {
     private _onSubmit: SubmitHandler | null = null;
 

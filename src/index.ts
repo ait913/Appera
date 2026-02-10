@@ -1,4 +1,5 @@
 export * from "./core/error";
+export * from "./core/types";
 export * from "./core/tools";
 export * from "./connection/connection";
 export * from "./connection/request";
